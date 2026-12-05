@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useMemo, useRef } from "react";
 import { Canvas } from "@react-three/fiber";
 import {
+  Bounds,
   Center,
   ContactShadows,
   Environment,
@@ -216,7 +217,7 @@ export const Viewport3D: React.FC = () => {
       <Canvas
         shadows
         dpr={[1, 2]}
-        camera={{ position: [2.2, 1.8, 2.6], fov: 42, near: 0.05, far: 500 }}
+        camera={{ position: [2.0, 1.4, -2.4], fov: 42, near: 0.05, far: 500 }}
         className="w-full h-full"
       >
         <color attach="background" args={["#0e0e10"]} />
@@ -255,12 +256,14 @@ export const Viewport3D: React.FC = () => {
         {glbUrl && (
           <ViewportErrorBoundary resetKey={glbUrl}>
             <Suspense fallback={null}>
-              <LoadedModel
-                url={glbUrl}
-                shading={shading}
-                hiddenObjects={hiddenObjects}
-                materialOverrides={materialOverrides}
-              />
+              <Bounds key={glbUrl} fit clip observe margin={1.55}>
+                <LoadedModel
+                  url={glbUrl}
+                  shading={shading}
+                  hiddenObjects={hiddenObjects}
+                  materialOverrides={materialOverrides}
+                />
+              </Bounds>
             </Suspense>
           </ViewportErrorBoundary>
         )}

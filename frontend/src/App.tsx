@@ -19,7 +19,7 @@ export const App: React.FC = () => {
   return (
     <div className="h-screen w-screen flex flex-col bg-[#0e0e10] text-zinc-100 overflow-hidden">
       <TopBar />
-      <div className="flex-1 flex min-h-0 overflow-hidden">
+      <div className="flex-1 flex flex-col-reverse lg:flex-row min-h-0 overflow-hidden">
         <Sidebar />
         <main className="flex-1 flex flex-col min-w-0 min-h-0 overflow-hidden">
           <Viewport3D />

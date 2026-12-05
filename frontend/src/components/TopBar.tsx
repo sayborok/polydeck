@@ -81,7 +81,7 @@ export const TopBar: React.FC = () => {
 
         <button
           onClick={() => setField("settingsOpen", true)}
-          className="flex items-center gap-1.5 text-xs font-mono px-2 py-1 rounded hover:bg-[#1b1b1f] transition-colors"
+          className="hidden sm:flex items-center gap-1.5 text-xs font-mono px-2 py-1 rounded hover:bg-[#1b1b1f] transition-colors"
           title={settings?.detected_blender_path || t("topbar.settingsTitle")}
         >
           <span
@@ -176,10 +176,10 @@ export const TopBar: React.FC = () => {
             <div className="relative">
               <button
                 onClick={() => setExportOpen((v) => !v)}
-                className="h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 flex items-center gap-1.5 transition-colors"
+                className="h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 flex items-center gap-1.5 whitespace-nowrap transition-colors"
               >
                 <Download className="w-3.5 h-3.5 text-zinc-400" />
-                <span>{t("topbar.export")}</span>
+                <span className="hidden sm:inline">{t("topbar.export")}</span>
                 <ChevronDown className="w-3 h-3 text-zinc-500" />
               </button>
 
