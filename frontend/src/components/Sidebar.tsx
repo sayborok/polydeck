@@ -91,7 +91,7 @@ export const Sidebar: React.FC = () => {
     activeProvider === "ollama" || Boolean(settings?.configured_keys?.[activeProvider]);
 
   return (
-    <aside className="w-full h-[42vh] lg:h-auto lg:w-[360px] shrink-0 bg-[#141417] border-t lg:border-t-0 lg:border-r border-[#27272c] flex flex-col overflow-hidden">
+    <aside className="w-full h-[30vh] lg:h-auto lg:w-[360px] shrink-0 bg-[#141417] border-t lg:border-t-0 lg:border-r border-[#27272c] flex flex-col overflow-hidden">
       {/* Mode Switcher */}
       <div className="p-3 border-b border-[#27272c]">
         <div className="grid grid-cols-2 bg-[#0e0e10] p-0.5 rounded-md border border-[#242429]">

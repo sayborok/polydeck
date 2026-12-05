@@ -123,7 +123,7 @@ export const TopBar: React.FC = () => {
 
         <button
           onClick={() => bundleInputRef.current?.click()}
-          className="h-7 px-2 rounded text-xs text-zinc-400 hover:text-zinc-200 hover:bg-[#1b1b1f] flex items-center gap-1 transition-colors"
+          className="hidden md:flex h-7 px-2 rounded text-xs text-zinc-400 hover:text-zinc-200 hover:bg-[#1b1b1f] items-center gap-1 transition-colors"
           title={t("topbar.importTitle")}
         >
           <Upload className="w-3.5 h-3.5" />
@@ -214,7 +214,7 @@ export const TopBar: React.FC = () => {
 
             <button
               onClick={renderStudioViews}
-              className="h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 flex items-center gap-1.5 transition-colors"
+              className="hidden sm:flex h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 items-center gap-1.5 transition-colors"
               title={t("topbar.rendersTitle")}
             >
               <Camera className="w-3.5 h-3.5 text-zinc-400" />
@@ -224,7 +224,7 @@ export const TopBar: React.FC = () => {
             <button
               onClick={handleOpenBlender}
               disabled={openingBlender}
-              className="h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 flex items-center gap-1.5 transition-colors disabled:opacity-50"
+              className="hidden sm:flex h-7 px-2.5 rounded text-xs font-medium bg-[#1b1b1f] hover:bg-[#24242a] border border-[#2c2c33] text-zinc-200 items-center gap-1.5 transition-colors disabled:opacity-50"
               title={t("topbar.openBlenderTitle")}
             >
               <ExternalLink className="w-3.5 h-3.5 text-[#e57c3a]" />
