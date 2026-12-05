@@ -4,6 +4,8 @@
 
 A local web studio that drives your installed **Blender** in headless mode to build, inspect, refine, and export 3D models from structured prompts or multi-view reference images.
 
+![Polydeck Studio — Retro Espresso Machine](docs/assets/polydeck-studio.png)
+
 Works in two modes:
 - **Prompt Relay (No API key required):** Composes a Blender-version-aware prompt you can copy into any browser chat (Gemini, ChatGPT, Claude), then paste the returned Python block back into Polydeck to build locally.
 - **Direct API:** Optional one-click generation using your own API key (Gemini, OpenAI, Anthropic, OpenRouter) or a local Ollama endpoint — with live model discovery, visual self-critique, and automatic traceback repair.

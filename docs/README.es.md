@@ -4,6 +4,8 @@
 
 Un estudio web local que controla tu instalación de **Blender** en modo headless para construir, inspeccionar, refinar y exportar modelos 3D a partir de prompts estructurados o imágenes de referencia multivista.
 
+![Polydeck Studio](assets/polydeck-studio.png)
+
 Funciona en dos modos:
 - **Puente de Prompt (Sin clave API):** Genera un prompt adaptado a tu versión de Blender para copiarlo en Gemini, ChatGPT o Claude y pegar el bloque Python resultante de vuelta en Polydeck.
 - **API Directa:** Generación opcional en un clic con tu propia clave API (Gemini, OpenAI, Anthropic, OpenRouter) o un servidor local de Ollama — con carga dinámica de modelos, autocrítica visual y autorreparación de errores.

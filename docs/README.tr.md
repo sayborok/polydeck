@@ -4,6 +4,8 @@
 
 Bilgisayarınızda kurulu yerel **Blender**’ı arka planda (headless) çalıştırarak yapılandırılmış metin promptlarından veya çok açılı referans görsellerden 3D model üreten, inceleyen, revize eden ve dışa aktaran açık kaynaklı web stüdyosu.
 
+![Polydeck Studio](assets/polydeck-cabin-tr.png)
+
 İki farklı modda çalışır:
 - **Prompt Aktarımı (API anahtarı gerektirmez):** Blender sürümünüze özel yapılandırılmış bir prompt oluşturur; Gemini, ChatGPT veya Claude’da sorup aldığınız Python çıktısını Polydeck’e yapıştırarak yerelde 3D model üretirsiniz.
 - **Doğrudan API:** Kendi API anahtarınızla (Gemini, OpenAI, Anthropic, OpenRouter) veya yerel Ollama ile tek tıkla üretim — canlı model listesi çekme, görsel öz-eleştiri ve otomatik hata onarım döngüsüyle.
